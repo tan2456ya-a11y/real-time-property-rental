@@ -1,0 +1,1 @@
+An all-in-one real-time platform for managing property rentals, maintenance requests, and shared amenities. It helps landlords, tenants, and managers track availability, handle service tickets, communicate easily, and monitor usage through a responsive, user-friendly dashboard accessible on any device.
